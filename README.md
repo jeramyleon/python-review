@@ -5,7 +5,7 @@ strengthening programming fundamentals, and improving Pythong proficiency.
 
 ## Roadmap 
 
-- [ ] 01 - Fundamentals 
+- [x] 01 - Fundamentals 
 - [ ] 02 - Strings 
 - [ ] 03 - Lists 
 - [ ] 04 - Tuples 
